@@ -40,6 +40,16 @@
 
 <p align="center"><img src="assets/stack.svg" alt="Réseau : Cisco, VLAN, OSPF, 802.1X, FreeRADIUS, UniFi, SD-WAN, Palo Alto, IPsec, DNSSEC. Systèmes et cloud : Linux, Windows Server, Active Directory, GPO, Proxmox, Docker, Google Cloud, Zabbix. Sécurité : EBIOS RM, PKI, Nmap, Wireshark, tcpdump, OSINT, RGPD, recommandations ANSSI. Code : Bash, PowerShell, Python, Java, HTML/CSS/JS, Git." width="100%"></p>
 
+### 🐍 Mon activité, croquée par un serpent
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ElvTech/ElvTech/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ElvTech/ElvTech/output/github-snake.svg">
+    <img alt="Un serpent qui mange mon graphe de contributions GitHub" src="https://raw.githubusercontent.com/ElvTech/ElvTech/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
 ### 🐈 Hors du terminal
 
 Deux chats, **Atsu** et **Yuko**, qui relisent mes scripts en dormant sur le clavier. Un faible pour le **design** et les keynotes Apple, les **jeux** (manette ou plateau), et l'**IA qui tourne en local**.
